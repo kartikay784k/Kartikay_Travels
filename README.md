@@ -1,4 +1,4 @@
-# TravelVista — Travel & Tourism Landing Page
+# KartikayVista — Travel & Tourism Landing Page
 
 A clean, responsive travel agency landing page built using **HTML5** and **CSS3** (Flexbox, CSS Grid, CSS custom properties, and media queries).
 
